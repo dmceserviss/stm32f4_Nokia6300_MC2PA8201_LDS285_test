@@ -1,6 +1,6 @@
 # MC2PA8201 & LDS183 Nokia TFT QVGA 240x320 Library (Arduino / STM32)
 
-An Arduino library for **2.0", 2.2", and 2.4" Nokia TFT QVGA (240x320)** displays with **MC2PA8201** and **Leadis LDS183** controllers via an **8-bit parallel MCU interface (Intel 8080)**, tested with **STM32F103C8T6 (Blue Pill)** in the **Arduino IDE**.
+For Arduino **2.0", 2.2", and 2.4" Nokia TFT QVGA (240x320)** displays with **MC2PA8201** and **Leadis LDS183** controllers via an **8-bit parallel MCU interface (Intel 8080)**, tested with **STM32F103C8T6 (Blue Pill)** in the **Arduino IDE**.
 
 ## 📱 Compatible Nokia Models
 * **Series 40:** 3120c, 3600s, 3720c, 5310x, 5330, 5610x, 5700x, 6110n, 6120c–6124c, 6208c–6220c, 6300, 6301, 6303, 6500c/s, 6555, 6600s, 6720c, 6730c, 6769s, 6790, 7310s, 7500, 8600.
@@ -51,4 +51,5 @@ Use `LCD_QVGA_Nokia6300_8_bit_8080_ID_Reader.ino` ([repository link](https://git
 | `LCD_D7` | `PA7` |
 
 ## 📐 Schematic Diagram
-<img src="https://github.com" alt="Nokia LCD to STM32 Wiring Diagram" width="600">
+<img src="stm32f4_Nokia6300_MC2PA8201_LDS285_test/images
+/LCD-Nokia-PINOUT.jpg" alt="Nokia LCD to STM32 Wiring Diagram" width="600">
