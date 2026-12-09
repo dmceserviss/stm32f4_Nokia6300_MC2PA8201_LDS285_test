@@ -1,4 +1,4 @@
-# MC2PA8201 & LDS183 Nokia TFT QVGA 240x320 Library (Arduino / STM32)
+# MC2PA8201 & LDS183 Nokia TFT QVGA 240x320 For (Arduino / STM32)
 
 For Arduino **2.0", 2.2", and 2.4" Nokia TFT QVGA (240x320)** displays with **MC2PA8201** and **Leadis LDS183** controllers via an **8-bit parallel MCU interface (Intel 8080)**, tested with **STM32F103C8T6 (Blue Pill)** in the **Arduino IDE**.
 
