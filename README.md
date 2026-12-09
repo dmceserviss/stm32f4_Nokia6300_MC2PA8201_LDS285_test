@@ -51,5 +51,5 @@ Use `LCD_QVGA_Nokia6300_8_bit_8080_ID_Reader.ino` ([repository link](https://git
 | `LCD_D7` | `PA7` |
 
 ## 📐 Schematic Diagram
-<img src="stm32f4_Nokia6300_MC2PA8201_LDS285_test/images
-/LCD-Nokia-PINOUT.jpg" alt="Nokia LCD to STM32 Wiring Diagram" width="600">
+<img src="stm32f4_Nokia6300_MC2PA8201_LDS285_test/images/LCD-Nokia-PINOUT.jpg" alt="Nokia LCD to STM32 Wiring Diagram" width="600">
+
