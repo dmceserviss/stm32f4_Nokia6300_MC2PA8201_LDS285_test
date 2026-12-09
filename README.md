@@ -21,7 +21,7 @@ For Arduino **2.0", 2.2", and 2.4" Nokia TFT QVGA (240x320)** displays with **MC
   Tested & Working.
 
 ## 🔍 Diagnostic Sketch
-Use `LCD_QVGA_Nokia6300_8_bit_8080_ID_Reader.ino` ([repository link](https://github.com)) at **115200 baud** to verify wiring and read display IDs.
+Use `LCD_QVGA_Nokia6300_8_bit_8080_ID_Reader.ino` ([repository link](https://github.com/dmceserviss/LCD_QVGA_Nokia6300_8_bit_8080_ID_Reader)) at **115200 baud** to verify wiring and read display IDs.
 
 ## 🔌 Pinout
 
